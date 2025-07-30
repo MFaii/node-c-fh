@@ -1,0 +1,6 @@
+# No subir node_modules
+node_modules/
+
+# No subir archivos de dependencias
+package.json
+package-lock.json
