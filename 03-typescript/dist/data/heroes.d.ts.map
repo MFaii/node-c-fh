@@ -1,0 +1,1 @@
+{"version":3,"file":"heroes.d.ts","sourceRoot":"","sources":["../../src/data/heroes.ts"],"names":[],"mappings":"AAAA,UAAU,IAAI;IACZ,EAAE,EAAE,MAAM,CAAC;IACX,IAAI,EAAE,MAAM,CAAC;IACb,KAAK,EAAE,MAAM,CAAC;CACf;AAED,eAAO,MAAM,MAAM,EAAE,IAAI,EAqBxB,CAAC"}
