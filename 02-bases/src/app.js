@@ -18,7 +18,14 @@ console.log({ john }); */
 
 const { getPokemonById } = require("./js-foundation/06-promises");
 
-getPokemonById(4)
+/* getPokemonById(4)
   .then((pokemon) => console.log({ pokemon }))
   .catch((error) => console.log(error))
-  .finally(() => console.log("Finally"));
+  .finally(() => console.log("Finally")); */
+
+const { buildLogger } = require("./plugins");
+
+const logger = buildLogger("app.js");
+
+logger.log("Hola!");
+logger.error("Esto es algo malo");
