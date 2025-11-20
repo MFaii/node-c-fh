@@ -3,7 +3,7 @@
 // const { getUserById } = require("./js-foundation/04-arrow");
 // console.log(emailTemplate);
 const { getAge, createId } = require("./plugins");
-const { buildMakePerson } = require("./js-foundation/05-factory");
+/* const { buildMakePerson } = require("./js-foundation/05-factory");
 
 const obj = {
   name: "John",
@@ -14,4 +14,11 @@ const makePerson = buildMakePerson({ getAge, createId });
 
 const john = makePerson(obj);
 
-console.log({ john });
+console.log({ john }); */
+
+const { getPokemonById } = require("./js-foundation/06-promises");
+
+getPokemonById(4)
+  .then((pokemon) => console.log({ pokemon }))
+  .catch((error) => console.log(error))
+  .finally(() => console.log("Finally"));
