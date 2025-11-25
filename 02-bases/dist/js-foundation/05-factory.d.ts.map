@@ -1,0 +1,1 @@
+{"version":3,"file":"05-factory.d.ts","sourceRoot":"","sources":["../../src/js-foundation/05-factory.ts"],"names":[],"mappings":"AAGA,UAAU,uBAAuB;IAC/B,OAAO,EAAE,MAAM,MAAM,CAAC;IACtB,MAAM,EAAE,CAAC,SAAS,EAAE,MAAM,KAAK,MAAM,CAAC;CACvC;AAED,UAAU,aAAa;IACrB,IAAI,EAAE,MAAM,CAAC;IACb,SAAS,EAAE,MAAM,CAAC;CACnB;AAED,eAAO,MAAM,eAAe,GAAI,sBAG7B,uBAAuB,MAChB,qBAAqB,aAAa;;;;;CAQ3C,CAAC"}
