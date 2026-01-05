@@ -1,0 +1,2 @@
+from -> npx ts-node src/app --base 100
+now -> node --loader ts-node/esm src/app.ts --base 100
