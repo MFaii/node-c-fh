@@ -1,0 +1,9 @@
+node_modules/
+dist/
+package.json
+package-lock.json
+logs/
+.env
+mongo/
+postgres/
+/src/generated/prisma
